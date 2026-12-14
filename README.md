@@ -20,3 +20,8 @@ Step-by-step command-line workflow for 16S rRNA amplicon metagenomics using `sra
 ```bash
 conda activate qiime2-amplicon-2024.2
 bash run_metagenomics_cli.sh
+
+## Notes
+Raw .fastq/.sra files, .qza/.qzv outputs, and reference databases are not included in this repository.
+
+Adjust fastp options and DADA2 truncation lengths (--p-trunc-len-f and --p-trunc-len-r) to match your sequencing read lengths and quality profiles.
