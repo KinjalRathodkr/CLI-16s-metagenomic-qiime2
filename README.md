@@ -2,7 +2,7 @@
 Command-line 16S rRNA amplicon metagenomics workflow using SRA Toolkit, FastQC, fastp, and QIIME 2.
 
 ## Overview
-Step-by-step command-line workflow for 16S rRNA amplicon metagenomics using `sra-toolkit`, `fastqc`, `fastp`, and `QIIME 2`, demonstrated on paired-end short-beaked echidna (*Tachyglossus aculeatus*) gut microbiome reads (`SRR24576517` and `SRR24576534`)[cite: 8].
+Step-by-step command-line workflow for 16S rRNA amplicon metagenomics using `sra-toolkit`, `fastqc`, `fastp`, and `QIIME 2`, demonstrated on paired-end short-beaked echidna gut microbiome reads (`SRR24576517` and `SRR24576534`)
 
 ## Files in This Repository
 - `Metagenomics_CLI.sh` — End-to-end shell script covering download, QC, trimming, QIIME 2 import, DADA2 denoising, taxonomic classification, and table export.
